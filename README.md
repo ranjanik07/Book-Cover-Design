@@ -37,132 +37,141 @@ Publish the website in the LocalHost.
 <head>
     <title>CSE</title>
     <style>
-        .bookpage{
-
+        .bookpage {
             width: 400px;
             height: 600px;
-            color:rgb(162, 67, 67);
+            color: rgb(162, 67, 67);
             margin-left: auto;
             margin-right: auto;
             padding: 20px;
-            font-family: ' Arial, sans-serif';
+            font-family: Arial, sans-serif;
             background-image: url(premium_photo-1701534008693-0eee0632d47a.jpeg);
             background-size: cover;
         }
-            
-        
-        .insight{
-            color:rgb(0, 194, 194);
-        
+
+        .insight {
+            color: rgb(0, 194, 194);
         }
-        
-        
-        .hrstyle{
-            width:100px;
+
+        .hrstyle {
+            width: 100px;
         }
-        .author{
-        
+
+        .author {
             display: inline;
             position: relative;
-            color:rgb(188, 42, 42);
-            top:190px;
-            
-            font-family:Georgia;
+            color: rgb(188, 42, 42);
+            top: 190px;
+            font-family: Georgia;
             font-size: medium;
         }
-        .booktitle{
-            color:rgb(37, 143, 143);
+
+        .booktitle {
+            color: rgb(37, 143, 143);
             font-family: Roquen;
             font-size: larger;
             text-align: center;
             position: relative;
             top: 30px;
-        
         }
+
         .id {
-            width:400px;
+            width: 400px;
             position: relative;
-            top:180px;
-            
+            top: 180px;
         }
-        .pub{
-            color:rgb(63, 182, 182);
+
+        .pub {
+            color: rgb(63, 182, 182);
             font-size: medium;
             position: relative;
-            top:155px;
-            left:330px;
+            top: 155px;
+            left: 330px;
         }
-        .ed{
-            color:rgb(7, 138, 138);
+
+        .ed {
+            color: rgb(7, 138, 138);
             font-size: medium;
             font-family: Verdana;
-            position:relative;
-            top:85px;
-        
+            position: relative;
+            top: 85px;
         }
-        .subtitle{
-            color:azure;
-            font-family:unicorn;
+
+        .subtitle {
+            color: azure;
+            font-family: unicorn;
             font-size: large;
             position: relative;
-            top:40px;
+            top: 40px;
         }
-        .mypic{
+
+        .mypic {
             position: relative;
             top: 135px;
             left: 260px;
             width: 90px;
             height: 80px;
-            background-size:contain;
+            background-size: contain;
         }
-        </style>
-        <title>Book Cover Page</title>
-        </head>
-        <body>
-        <div class="bookpage">
-            <div class="insight">
-                MUSIC
-            </div>
-            <div class="hrstyle">
-                <hr style="color:rgb(157, 121, 66)">
-            </div>
-            <div class="booktitle">
-                <h1>INTRODUCTION TO COMPUTER SCIENCE</h1></div>
-            <div class="subtitle">
-                 books for beginners
-            </div>
-            <div class="subtitle">
-                 Top seller of 2023
-            </div>
+    </style>
 
-            <div class="mypic">
-                <img src="![download](https://github.com/user-attachments/assets/5023a750-6de0-4a67-a88c-18cfc6792335)" width="120" Height="100"
-" >
-            </div>
-            <div class="id">
-                <hr style="color:blanchedalmond">
-            </div>
-            <div class="author">
-               <p><b>JOSHITHA</b></p>
-            </div>
-            <div class="pub">
-                SEC
-            </div>
-            <div class="ed">
-                <b>SPECIAL EDITION</b>
-            </div>
+    <title>Book Cover Page</title>
+</head>
+
+<body>
+    <div class="bookpage">
+
+        <div class="insight">
+            MUSIC
         </div>
-        </body>
-        
+
+        <div class="hrstyle">
+            <hr style="color:rgb(157, 121, 66)">
+        </div>
+
+        <div class="booktitle">
+            <h1>INTRODUCTION TO COMPUTER SCIENCE</h1>
+        </div>
+
+        <div class="subtitle">
+            books for beginners
+        </div>
+
+        <div class="subtitle">
+            Top seller of 2023
+        </div>
+
+        <div class="mypic">
+            <img src="![download](https://github.com/user-attachments/assets/5023a750-6de0-4a67-a88c-18cfc6792335)" width="120" height="100">
+        </div>
+
+        <div class="id">
+            <hr style="color:blanchedalmond">
+        </div>
+
+        <div class="author">
+            <p><b>RANJANI K (212224230220)</b></p>
+        </div>
+
+        <div class="pub">
+            SEC
+        </div>
+
+        <div class="ed">
+            <b>SPECIAL EDITION</b>
+        </div>
+
+    </div>
+</body>
 
 </html>
-
-
 ```
 
 
+
 ## OUTPUT:
-<img width="1152" height="774" alt="image" src="https://github.com/user-attachments/assets/183e8b1a-b78d-4c48-b246-ad36ff57f83e" />
+<img width="1651" height="987" alt="image" src="https://github.com/user-attachments/assets/e48e7d99-68d4-4db3-8d67-ea75319d8271" />
+
 
 
 
